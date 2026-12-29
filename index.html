@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OUSMANE CISSE — MONTEUR / TRUQUISTE VIDEO</title>
+  <meta name="description" content="CV artistique de OUSMANE CISSE, MONTEUR / TRUQUISTE VIDEO." />
+
+  <!-- Polices Google Fonts (référence éditoriale condensée + sans-serif propre) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bgMain: '#131416',
+            bgCard: '#1b1c1f',
+            bgCardHover: '#222328',
+            borderLine: '#2b2c31',
+            txtPrimary: '#f2f2f2',
+            txtSecondary: '#9ca0a8',
+            accent: '#f2f2f2'
+          },
+          fontFamily: {
+            display: ['Oswald', 'Impact', 'sans-serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Bibliothèque QRCode.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <style>
+    body {
+      background-color: #131416;
+      color: #f2f2f2;
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .metallic-glow {
+      background: radial-gradient(circle at 22% 50%, rgba(255, 255, 255, 0.14) 0%, rgba(19, 20, 22, 0) 60%);
+    }
+
+    .hero-arc {
+      position: absolute;
+      right: -80px;
+      top: 50%;
+      width: 440px;
+      height: 440px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #131416;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2f3138;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #f2f2f2;
+    }
+  </style>
+</head>
+<body class="selection:bg-txtPrimary selection:text-bgMain">
+
+  <!-- =====================================================================
+       EN-TÊTE MINIMALISTE (Nom seul à gauche, aucun logo CO)
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 border-b border-borderLine bg-bgMain/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <a href="#top" id="nav-brand-name" class="font-display text-lg font-semibold uppercase tracking-[0.18em] text-txtPrimary transition hover:opacity-75">
+        OUSMANE CISSE
+      </a>
+
+      <nav class="flex items-center gap-4 sm:gap-6">
+        <div class="hidden items-center gap-6 text-[11px] font-medium uppercase tracking-[0.16em] text-txtSecondary md:flex">
+          <a href="#projets" class="transition hover:text-txtPrimary">Projets</a>
+          <a href="#experience" class="transition hover:text-txtPrimary">Expérience</a>
+          <a href="#showreels" class="transition hover:text-txtPrimary">Showreels</a>
+          <a href="#competences" class="transition hover:text-txtPrimary">Compétences</a>
+          <a href="#formation" class="transition hover:text-txtPrimary">Formation</a>
+          <a href="#contact" class="transition hover:text-txtPrimary">Contact</a>
+        </div>
+
+        <button
+          type="button"
+          onclick="openAdmin()"
+          class="inline-flex items-center gap-1.5 rounded-full border border-borderLine bg-bgCard px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-txtPrimary transition hover:bg-txtPrimary hover:text-bgMain"
+          title="Espace Admin"
+        >
+          <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          <span>Admin</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       VUE PUBLIQUE — STYLE ÉDITORIAL ANTHRACITE (ref.jpg)
+       ===================================================================== -->
+  <main id="public-view">
+    <div id="top"></div>
+
+    <!-- HERO MONUMENTAL (sans badge de disponibilité/localisation ni bouton PDF) -->
+    <section class="relative overflow-hidden border-b border-borderLine pt-14 pb-16 sm:pt-20 sm:pb-24">
+      <div class="hero-arc"></div>
+      <svg class="pointer-events-none absolute right-12 top-1/2 hidden h-6 w-6 -translate-y-1/2 text-txtPrimary/60 lg:block" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2L12 2z"/>
+      </svg>
+
+      <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <p id="hero-name" class="text-[11px] font-semibold uppercase tracking-[0.28em] text-txtSecondary">
+          OUSMANE CISSE
+        </p>
+        <h1 id="hero-title" class="mt-2 font-display text-5xl font-bold uppercase leading-[0.94] tracking-tight text-txtPrimary sm:text-7xl lg:text-[96px]">
+          MONTEUR /<br />TRUQUISTE VIDEO
+        </h1>
+
+        <div class="mt-8 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <p id="hero-profile" class="max-w-xl text-sm leading-relaxed text-txtSecondary sm:text-base">
+            Passionné par le montage et le langage visuel, je conçois des vidéos qui racontent une histoire et suscitent des émotions. Maîtrise des logiciels professionnels, sens du rythme et de la narration, créativité au service de chaque projet artistique, cinématographique, publicitaire ou institutionnel.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a
+              href="#showreels"
+              class="inline-flex items-center gap-2 rounded-sm bg-txtPrimary px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-bgMain transition hover:bg-white"
+            >
+              <span>Voir les Showreels</span>
+              <span>↗</span>
+            </a>
+            <a
+              href="#experience"
+              class="inline-flex items-center gap-2 rounded-sm border border-borderLine bg-bgCard px-6 py-3 text-xs font-semibold uppercase tracking-[0.16em] text-txtPrimary transition hover:border-txtPrimary"
+            >
+              Expérience
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDE DE 4 CHIFFRES CLÉS -->
+    <section class="border-b border-borderLine bg-bgCard/40">
+      <div class="mx-auto grid max-w-6xl grid-cols-2 divide-x divide-y divide-borderLine sm:grid-cols-4 sm:divide-y-0">
+        <div class="p-6 text-center sm:p-8">
+          <p class="font-display text-3xl font-semibold text-txtPrimary sm:text-4xl">10+</p>
+          <p class="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-txtSecondary">Ans d'expérience</p>
+        </div>
+        <div class="p-6 text-center sm:p-8">
+          <p class="font-display text-3xl font-semibold text-txtPrimary sm:text-4xl">02</p>
+          <p class="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-txtSecondary">Sélections festivals</p>
+        </div>
+        <div class="p-6 text-center sm:p-8">
+          <p class="font-display text-3xl font-semibold text-txtPrimary sm:text-4xl">04</p>
+          <p class="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-txtSecondary">Productions majeures</p>
+        </div>
+        <div class="p-6 text-center sm:p-8">
+          <p class="font-display text-3xl font-semibold text-txtPrimary sm:text-4xl">2014</p>
+          <p class="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-txtSecondary">DTS IDA</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. PROJETS MARQUANTS -->
+    <section id="projets" class="border-b border-borderLine py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 flex items-end justify-between gap-4">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-txtSecondary">Distinctions &amp; Sélections</p>
+            <h2 class="mt-1 font-display text-3xl font-semibold uppercase tracking-wide text-txtPrimary sm:text-4xl">
+              Projets marquants
+            </h2>
+          </div>
+        </div>
+        <div id="public-highlights-grid" class="grid gap-6 md:grid-cols-2"></div>
+      </div>
+    </section>
+
+    <!-- 2. SHOWREELS & EXTRAITS (3 colonnes avec flèche circulaire) -->
+    <section id="showreels" class="border-b border-borderLine py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-10 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-txtSecondary">Featured Work</p>
+            <h2 class="mt-1 font-display text-3xl font-semibold uppercase tracking-wide text-txtPrimary sm:text-4xl">
+              Showreels
+            </h2>
+          </div>
+          <p class="text-xs text-txtSecondary">Cliquez sur une carte pour ouvrir le lecteur vidéo.</p>
+        </div>
+        <div id="public-showreels-grid" class="grid gap-5 md:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- 3. EXPÉRIENCE ARTISTIQUE (filtrable) -->
+    <section id="experience" class="border-b border-borderLine bg-[#16171a] py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-txtSecondary">Filmographie &amp; Missions</p>
+            <h2 class="mt-1 font-display text-3xl font-semibold uppercase tracking-wide text-txtPrimary sm:text-4xl">
+              Expérience artistique
+            </h2>
+          </div>
+          <div id="experience-filters" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div id="public-experience-grid" class="grid gap-5 md:grid-cols-2"></div>
+      </div>
+    </section>
+
+    <!-- 4. COMPÉTENCES TECHNIQUES & FORMATION (grille asymétrique) -->
+    <section id="competences" class="border-b border-borderLine py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-10 lg:grid-cols-12">
+          <!-- Colonne gauche : Compétences & Postproduction -->
+          <div class="lg:col-span-7">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-txtSecondary">Savoir-faire</p>
+            <h2 class="mt-1 font-display text-3xl font-semibold uppercase tracking-wide text-txtPrimary sm:text-4xl">
+              Compétences techniques
+            </h2>
+            <div id="public-skills-grid" class="mt-8 grid gap-4 sm:grid-cols-2"></div>
+          </div>
+
+          <!-- Colonne droite : Formation -->
+          <div id="formation" class="lg:col-span-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-txtSecondary">Parcours Académique</p>
+            <h2 class="mt-1 font-display text-3xl font-semibold uppercase tracking-wide text-txtPrimary sm:text-4xl">
+              Formation
+            </h2>
+            <div id="public-education-list" class="mt-8 space-y-4"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROCESSUS DE POSTPRODUCTION (5 étapes fidèle à la maquette) -->
+    <section class="border-b border-borderLine bg-[#16171a] py-14 sm:py-16">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-txtSecondary">Workflow</p>
+        <h2 class="mt-1 font-display text-2xl font-semibold uppercase tracking-wide text-txtPrimary sm:text-3xl">
+          Processus de postproduction
+        </h2>
+        <div class="mt-8 grid grid-cols-1 divide-y divide-borderLine border border-borderLine bg-bgCard sm:grid-cols-5 sm:divide-x sm:divide-y-0">
+          <div class="p-5">
+            <p class="font-display text-xs tracking-widest text-txtSecondary">01 DÉRUSHAGE</p>
+            <p class="mt-2 text-xs leading-relaxed text-txtSecondary">Sélection et organisation rigoureuse des prises.</p>
+          </div>
+          <div class="p-5">
+            <p class="font-display text-xs tracking-widest text-txtSecondary">02 MONTAGE</p>
+            <p class="mt-2 text-xs leading-relaxed text-txtSecondary">Construction narrative, rythme et continuité.</p>
+          </div>
+          <div class="p-5">
+            <p class="font-display text-xs tracking-widest text-txtSecondary">03 VFX &amp; TRUQUAGE</p>
+            <p class="mt-2 text-xs leading-relaxed text-txtSecondary">Supervision VFX et truquage de plans.</p>
+          </div>
+          <div class="p-5">
+            <p class="font-display text-xs tracking-widest text-txtSecondary">04 ÉTALONNAGE</p>
+            <p class="mt-2 text-xs leading-relaxed text-txtSecondary">Traitement couleur sur DaVinci Color.</p>
+          </div>
+          <div class="p-5">
+            <p class="font-display text-xs tracking-widest text-txtSecondary">05 LIVRAISON</p>
+            <p class="mt-2 text-xs leading-relaxed text-txtSecondary">Habillage graphique et finishing final.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BANNIÈRE FINALE CONTACT (lueur argentée diagonale) -->
+    <section id="contact" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div class="metallic-glow grid gap-8 border border-borderLine bg-bgCard p-8 sm:p-12 lg:grid-cols-12 lg:items-center">
+          <div class="lg:col-span-6">
+            <h2 class="font-display text-4xl font-bold uppercase leading-[0.95] text-txtPrimary sm:text-5xl">
+              Travaillons<br />ensemble sur<br />votre prochain film
+            </h2>
+          </div>
+          <div id="public-contact-grid" class="grid gap-4 sm:grid-cols-2 lg:col-span-6"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="border-t border-borderLine bg-bgMain py-7 text-center">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <p id="footer-text" class="text-[11px] uppercase tracking-[0.18em] text-txtSecondary">
+        © 2026 OUSMANE CISSE — CV Artistique.
+      </p>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL LECTEUR VIDÉO (SHOWREELS)
+       ===================================================================== -->
+  <div id="video-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-4xl overflow-hidden border border-borderLine bg-bgCard shadow-2xl">
+      <div class="flex items-center justify-between border-b border-borderLine px-5 py-3.5">
+        <div>
+          <p id="video-modal-category" class="text-[11px] font-semibold uppercase tracking-wider text-txtSecondary"></p>
+          <h3 id="video-modal-title" class="font-display text-lg font-semibold uppercase text-txtPrimary"></h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeVideoModal()"
+          class="border border-borderLine p-2 text-txtSecondary transition hover:border-txtPrimary hover:text-txtPrimary"
+          aria-label="Fermer le lecteur"
+        >
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="video-modal-body" class="relative aspect-video w-full bg-black"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL DE CONFIRMATION PERSONNALISÉE
+       ===================================================================== -->
+  <div id="confirm-modal" class="fixed inset-0 z-[70] hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-md border border-borderLine bg-bgCard p-6 shadow-2xl">
+      <p class="text-[11px] font-semibold uppercase tracking-widest text-txtSecondary">Confirmation</p>
+      <h3 id="confirm-modal-title" class="mt-2 font-display text-xl font-semibold uppercase text-txtPrimary"></h3>
+      <p id="confirm-modal-message" class="mt-2 text-sm text-txtSecondary"></p>
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <button type="button" onclick="closeConfirmModal(false)" class="border border-borderLine px-4 py-2 text-xs font-semibold text-txtSecondary hover:text-txtPrimary">
+          Annuler
+        </button>
+        <button type="button" onclick="closeConfirmModal(true)" class="bg-red-500/90 px-4 py-2 text-xs font-semibold text-white hover:bg-red-500">
+          Confirmer
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="global-toast" class="fixed bottom-6 right-6 z-[80] hidden border border-txtPrimary/50 bg-bgCard px-4 py-3 text-xs font-semibold text-txtPrimary shadow-2xl">
+    Modifications enregistrées
+  </div>
+
+  <!-- =====================================================================
+       ESPACE ADMIN PRIVÉ (Overlay plein écran)
+       ===================================================================== -->
+  <div id="admin-overlay" class="fixed inset-0 z-50 hidden overflow-y-auto bg-bgMain/95 backdrop-blur-md">
+    <!-- CONNEXION -->
+    <div id="admin-login-screen" class="flex min-h-screen items-center justify-center p-4">
+      <div class="w-full max-w-md border border-borderLine bg-bgCard p-7 shadow-2xl">
+        <div class="mb-6 flex items-center justify-between">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-txtSecondary">Accès Restreint</p>
+            <h2 class="mt-1 font-display text-2xl font-semibold uppercase text-txtPrimary">Administration</h2>
+          </div>
+          <button type="button" onclick="closeAdmin()" class="border border-borderLine p-2 text-txtSecondary hover:border-txtPrimary hover:text-txtPrimary" title="Retour au CV">
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <form onsubmit="handleAdminLogin(event)" class="space-y-4">
+          <div>
+            <label for="admin-pin-input" class="mb-1.5 block text-xs font-medium text-txtSecondary">
+              Code PIN / Mot de passe
+            </label>
+            <input
+              id="admin-pin-input"
+              type="password"
+              placeholder="Entrez votre code PIN..."
+              class="w-full border border-borderLine bg-bgMain px-4 py-3 text-sm text-txtPrimary placeholder:text-txtSecondary/50 focus:border-txtPrimary focus:outline-none"
+              required
+            />
+          </div>
+
+          <p id="admin-login-error" class="hidden border border-red-500/30 bg-red-500/10 px-3 py-2 text-xs text-red-400">
+            Code incorrect. Veuillez réessayer.
+          </p>
+
+          <button type="submit" class="w-full bg-txtPrimary px-4 py-3 text-xs font-semibold uppercase tracking-widest text-bgMain transition hover:bg-white">
+            Se connecter
+          </button>
+        </form>
+
+      </div>
+    </div>
+
+    <!-- TABLEAU DE BORD (7 ONGLETS) -->
+    <div id="admin-dashboard" class="hidden min-h-screen">
+      <div class="sticky top-0 z-10 border-b border-borderLine bg-bgMain/95 backdrop-blur-md">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+          <div class="flex items-center gap-2.5">
+            <span class="h-2 w-2 rounded-full bg-txtPrimary"></span>
+            <h2 class="font-display text-sm font-semibold uppercase tracking-[0.2em] text-txtPrimary">
+              Admin — CV Artistique
+            </h2>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-end gap-2.5">
+            <span id="draft-badge" class="hidden text-[11px] font-semibold text-amber-400">Modifications non publiées</span>
+            <button type="button" onclick="exportDataJson()" class="bg-txtPrimary px-3.5 py-2 text-xs font-semibold text-bgMain transition hover:bg-white">
+              Exporter data.json
+            </button>
+            <button type="button" onclick="closeAdmin()" class="border border-borderLine bg-bgCard px-3.5 py-2 text-xs font-medium text-txtPrimary transition hover:border-txtPrimary">
+              Voir le CV public
+            </button>
+            <button type="button" onclick="logoutAdmin()" class="border border-borderLine px-3.5 py-2 text-xs font-medium text-txtSecondary transition hover:border-red-500/40 hover:text-red-400">
+              Déconnexion
+            </button>
+          </div>
+        </div>
+
+        <div class="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4 sm:px-6 lg:px-8">
+          <button type="button" data-tab="profile" onclick="switchAdminTab('profile')" class="admin-tab whitespace-nowrap border-b-2 border-txtPrimary px-3.5 py-3 text-xs font-semibold uppercase tracking-wider text-txtPrimary">Profil &amp; Contact</button>
+          <button type="button" data-tab="experience" onclick="switchAdminTab('experience')" class="admin-tab whitespace-nowrap border-b-2 border-transparent px-3.5 py-3 text-xs font-semibold uppercase tracking-wider text-txtSecondary hover:text-txtPrimary">Expérience</button>
+          <button type="button" data-tab="highlights" onclick="switchAdminTab('highlights')" class="admin-tab whitespace-nowrap border-b-2 border-transparent px-3.5 py-3 text-xs font-semibold uppercase tracking-wider text-txtSecondary hover:text-txtPrimary">Projets marquants</button>
+          <button type="button" data-tab="showreels" onclick="switchAdminTab('showreels')" class="admin-tab whitespace-nowrap border-b-2 border-transparent px-3.5 py-3 text-xs font-semibold uppercase tracking-wider text-txtSecondary hover:text-txtPrimary">Showreels</button>
+          <button type="button" data-tab="skills" onclick="switchAdminTab('skills')" class="admin-tab whitespace-nowrap border-b-2 border-transparent px-3.5 py-3 text-xs font-semibold uppercase tracking-wider text-txtSecondary hover:text-txtPrimary">Compétences</button>
+          <button type="button" data-tab="education" onclick="switchAdminTab('education')" class="admin-tab whitespace-nowrap border-b-2 border-transparent px-3.5 py-3 text-xs font-semibold uppercase tracking-wider text-txtSecondary hover:text-txtPrimary">Formation</button>
+          <button type="button" data-tab="share" onclick="switchAdminTab('share')" class="admin-tab whitespace-nowrap border-b-2 border-transparent px-3.5 py-3 text-xs font-semibold uppercase tracking-wider text-txtSecondary hover:text-txtPrimary">Partage &amp; QR Code</button>
+        </div>
+      </div>
+
+      <div class="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8">
+        <div id="tab-profile" class="admin-panel space-y-6"></div>
+        <div id="tab-experience" class="admin-panel hidden space-y-6"></div>
+        <div id="tab-highlights" class="admin-panel hidden space-y-6"></div>
+        <div id="tab-showreels" class="admin-panel hidden space-y-6"></div>
+        <div id="tab-skills" class="admin-panel hidden space-y-6"></div>
+        <div id="tab-education" class="admin-panel hidden space-y-6"></div>
+        <div id="tab-share" class="admin-panel hidden space-y-6"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       DONNÉES EXACTES DU PDF & LOGIQUE APPLICATIVE
+       ===================================================================== -->
+  <script>
+    const STORAGE_KEY = 'ousmane_cisse_cv_pdf_exact_v1';
+    const DRAFT_KEY = 'ousmane_cisse_cv_draft_v2';
+    const DATA_FILE = 'data.json';
+    const DEFAULT_PIN_HASH = '6051fc84a7a0d74c225fb18a496b09952da5642e60723ecae543298edd7d82d6';
+
+    const DEFAULT_DATA = {
+      profile: {
+        name: 'OUSMANE CISSE',
+        title: 'MONTEUR / TRUQUISTE VIDEO',
+        summary: 'Passionné par le montage et le langage visuel, je conçois des vidéos qui racontent une histoire et suscitent des émotions. Maîtrise des logiciels professionnels, sens du rythme et de la narration, créativité au service de chaque projet artistique, cinématographique, publicitaire ou institutionnel.',
+        phone1: '+225 07 99 40 36 48',
+        phone2: '05 84 70 10 30',
+        email: 'berlecka.cisse@gmail.com',
+        location: "Abidjan - Côte d'Ivoire"
+      },
+      highlights: [
+        {
+          id: 'hl-1',
+          format: 'Court-métrage',
+          title: 'LE FETICHE',
+          selection: 'Sélectionné au Festival de Cannes 2025'
+        },
+        {
+          id: 'hl-2',
+          format: 'Long-métrage',
+          title: 'INNOCENT MALGRE TOUT',
+          selection: 'Sélectionné au FESPACO 2017'
+        }
+      ],
+      experience: [
+        {
+          id: 'exp-1',
+          type: 'Série / Production',
+          role: 'Monteur',
+          project: "SOL PRODUCTION / L'AGENCE",
+          period: "Sep 2024 à aujourd'hui",
+          details: 'Sélection et dérushage des images ; montage et suivi de la continuité ; supervision VFX ; truquage de plans.'
+        },
+        {
+          id: 'exp-2',
+          type: 'Communication / Institutionnel',
+          role: 'Chef de projet de communication',
+          project: 'C2D FADCI',
+          period: 'Fév 2025',
+          details: "Scénario et réalisation de film d'animation 2D ; réalisation et montage de reportage ; direction artistique (affiche publicitaire, création d'image 2D, film d'animation)."
+        },
+        {
+          id: 'exp-3',
+          type: 'Court-métrage',
+          role: 'Monteur',
+          project: 'KARANGOU STUDIO / LE FETICHE',
+          period: '2023',
+          details: 'Montage du court-métrage ; supervision VFX ; truquage de plans ; étalonnage ; pré-mixage sonore.'
+        },
+        {
+          id: 'exp-4',
+          type: 'Long-métrage',
+          role: 'Monteur',
+          project: 'KARANGOU STUDIO / INNOCENT MALGRE TOUT',
+          period: '2015',
+          details: 'Montage du long-métrage ; supervision VFX ; truquage de plans ; étalonnage.'
+        }
+      ],
+      showreels: [
+        {
+          id: 'sr-1',
+          title: "L'AGENCE",
+          category: 'SOL PRODUCTION',
+          role: 'Montage, suivi de la continuité, supervision VFX & truquage de plans',
+          url: ''
+        },
+        {
+          id: 'sr-2',
+          title: 'LE FETICHE',
+          category: 'Court-métrage · Cannes 2025',
+          role: 'Montage, supervision VFX, truquage, étalonnage & pré-mixage sonore',
+          url: ''
+        },
+        {
+          id: 'sr-3',
+          title: 'INNOCENT MALGRE TOUT',
+          category: 'Long-métrage · FESPACO 2017',
+          role: 'Montage, supervision VFX, truquage de plans & étalonnage',
+          url: ''
+        }
+      ],
+      skills: [
+        {
+          id: 'sk-1',
+          title: 'Logiciels',
+          items: ['Adobe Premiere Pro', 'DaVinci Resolve', 'After Effects']
+        },
+        {
+          id: 'sk-2',
+          title: 'Postproduction',
+          items: ['Montage', 'Étalonnage (DaVinci Color)', 'Habillage graphique', 'VFX']
+        },
+        {
+          id: 'sk-3',
+          title: 'Compétences artistiques',
+          items: ['Storytelling', 'Rythme visuel', "Esthétique de l'image"]
+        }
+      ],
+      education: [
+        {
+          id: 'edu-1',
+          degree: "DTS Informatique Développeur d'Application (IDA)",
+          school: 'Groupe ITA Ingénierie SA',
+          year: '2014'
+        }
+      ]
+    };
+
+    let publishedData = copyData(DEFAULT_DATA);
+    let appData = loadData();
+    let dataReady = Promise.resolve();
+    let isAuthenticated = false;
+    let activeExpFilter = 'Tous';
+    let confirmCallback = null;
+
+    function copyData(data) {
+      return JSON.parse(JSON.stringify(data));
+    }
+
+    function isValidData(d) {
+      return !!(d && d.profile &&
+        ['highlights', 'experience', 'showreels', 'skills', 'education'].every(k => Array.isArray(d[k])));
+    }
+
+    function loadData() {
+      return copyData(DEFAULT_DATA);
+    }
+
+    // Lit data.json (placé à côté de index.html), puis le brouillon local éventuel
+    async function loadServerData() {
+      try {
+        const res = await fetch(DATA_FILE, { cache: 'no-store' });
+        if (res.ok) {
+          const json = await res.json();
+          if (!isValidData(json)) throw new Error('structure incorrecte');
+          publishedData = json;
+        }
+      } catch (err) {
+        console.error('data.json illisible :', err);
+        if (new URLSearchParams(window.location.search).get('admin') === 'true') {
+          showToast('data.json non lu : vérifiez le fichier');
+        }
+      }
+      appData = copyData(publishedData);
+      try {
+        const draft = JSON.parse(localStorage.getItem(DRAFT_KEY));
+        // Le brouillon est abandonné dès qu'un nouveau data.json est en ligne
+        if (draft && draft.base === JSON.stringify(publishedData) && isValidData(draft.data)) {
+          appData = draft.data;
+        } else if (!draft) {
+          const old = JSON.parse(localStorage.getItem(STORAGE_KEY));
+          if (isValidData(old)) appData = old;
+        }
+      } catch (err) {
+        console.error('Erreur localStorage:', err);
+      }
+      updateDraftBadge();
+    }
+
+    function updateDraftBadge() {
+      const changed = JSON.stringify(appData) !== JSON.stringify(publishedData);
+      document.getElementById('draft-badge').classList.toggle('hidden', !changed);
+    }
+
+    function saveData(notify = true) {
+      try {
+        localStorage.setItem(DRAFT_KEY, JSON.stringify({ base: JSON.stringify(publishedData), data: appData }));
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (err) {
+        console.error('Erreur sauvegarde:', err);
+      }
+      renderPublicSite();
+      updateDraftBadge();
+      if (notify) showToast('Brouillon enregistré : exportez data.json');
+    }
+
+    function exportDataJson() {
+      const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = DATA_FILE;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+      showToast('data.json exporté : placez-le sur le serveur');
+    }
+
+    async function hashPin(pin) {
+      const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(pin));
+      return Array.from(new Uint8Array(bytes), b => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    function escapeHtml(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('global-toast');
+      if (!toast) return;
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimeout);
+      window.__toastTimeout = setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    function openConfirmModal(title, message, onConfirm) {
+      confirmCallback = onConfirm;
+      document.getElementById('confirm-modal-title').textContent = title;
+      document.getElementById('confirm-modal-message').textContent = message;
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeConfirmModal(confirmed) {
+      const modal = document.getElementById('confirm-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      if (confirmed && typeof confirmCallback === 'function') confirmCallback();
+      confirmCallback = null;
+    }
+
+    function parseVideoUrl(url) {
+      if (!url) return null;
+      const trimmed = url.trim();
+      if (!trimmed) return null;
+      if (/\.(mp4|webm|ogg)(\?.*)?$/i.test(trimmed)) return { type: 'mp4', src: trimmed };
+      if (trimmed.includes('youtube.com/embed/') || trimmed.includes('player.vimeo.com/video/')) {
+        return { type: 'iframe', src: trimmed };
+      }
+      const ytMatch = trimmed.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/)([a-zA-Z0-9_-]{6,})/);
+      if (ytMatch && ytMatch[1]) return { type: 'iframe', src: `https://www.youtube.com/embed/${ytMatch[1]}?autoplay=1&rel=0` };
+      const vimeoMatch = trimmed.match(/vimeo\.com\/(\d+)/);
+      if (vimeoMatch && vimeoMatch[1]) return { type: 'iframe', src: `https://player.vimeo.com/video/${vimeoMatch[1]}?autoplay=1` };
+      return { type: 'iframe', src: trimmed };
+    }
+
+    // =========================================================================
+    // RENDU DE LA VUE PUBLIQUE
+    // =========================================================================
+    function renderPublicSite() {
+      const p = appData.profile || DEFAULT_DATA.profile;
+      document.getElementById('nav-brand-name').textContent = p.name;
+      document.getElementById('hero-name').textContent = p.name;
+      document.getElementById('hero-title').innerHTML = escapeHtml(p.title).replace(/\s*\/\s*/, ' /<br />');
+      document.getElementById('hero-profile').textContent = p.summary;
+      document.getElementById('footer-text').textContent = `© 2026 ${p.name} — CV Artistique.`;
+      document.title = `${p.name} — ${p.title}`;
+
+      renderPublicHighlights();
+      renderPublicShowreels();
+      renderPublicExperience();
+      renderPublicSkills();
+      renderPublicEducation();
+      renderPublicContact();
+    }
+
+    function renderPublicHighlights() {
+      const grid = document.getElementById('public-highlights-grid');
+      const items = appData.highlights || [];
+      if (!items.length) {
+        grid.innerHTML = `<p class="text-sm text-txtSecondary">Aucun projet marquant enregistré.</p>`;
+        return;
+      }
+      grid.innerHTML = items.map(item => `
+        <article class="flex flex-col justify-between border border-borderLine bg-bgCard p-6 transition hover:border-txtPrimary">
+          <div>
+            <span class="inline-block border border-borderLine px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-txtSecondary">
+              ${escapeHtml(item.format)}
+            </span>
+            <h3 class="mt-4 font-display text-3xl font-semibold uppercase tracking-wide text-txtPrimary">
+              [${escapeHtml(item.title)}]
+            </h3>
+            <p class="mt-2 text-sm text-txtSecondary">${escapeHtml(item.selection)}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderPublicShowreels() {
+      const grid = document.getElementById('public-showreels-grid');
+      const items = appData.showreels || [];
+      if (!items.length) {
+        grid.innerHTML = `<p class="text-sm text-txtSecondary">Aucun showreel disponible.</p>`;
+        return;
+      }
+      grid.innerHTML = items.map((sr, idx) => `
+        <button
+          type="button"
+          onclick="openVideoModal(${idx})"
+          class="group flex flex-col justify-between border border-borderLine bg-bgCard p-5 text-left transition hover:border-txtPrimary hover:bg-bgCardHover"
+        >
+          <div class="relative flex aspect-video w-full items-center justify-center border border-borderLine bg-[#101113]">
+            <div class="flex h-12 w-12 items-center justify-center rounded-full border border-txtPrimary/60 text-txtPrimary transition group-hover:bg-txtPrimary group-hover:text-bgMain">
+              <svg class="ml-0.5 h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+            </div>
+            <span class="absolute bottom-2.5 right-2.5 bg-black/80 px-2 py-0.5 text-[10px] uppercase tracking-wider text-txtSecondary">
+              ${sr.url ? 'Lire' : 'À lier'}
+            </span>
+          </div>
+          <div class="mt-4 flex items-end justify-between gap-3">
+            <div>
+              <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-txtSecondary">${escapeHtml(sr.category)}</p>
+              <h3 class="mt-1 font-display text-xl font-semibold uppercase text-txtPrimary">${escapeHtml(sr.title)}</h3>
+              <p class="mt-1 text-xs text-txtSecondary">${escapeHtml(sr.role)}</p>
+            </div>
+            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-borderLine text-sm text-txtPrimary transition group-hover:bg-txtPrimary group-hover:text-bgMain">
+              ↗
+            </span>
+          </div>
+        </button>
+      `).join('');
+    }
+
+    function openVideoModal(index) {
+      const sr = (appData.showreels || [])[index];
+      if (!sr) return;
+      document.getElementById('video-modal-category').textContent = sr.category;
+      document.getElementById('video-modal-title').textContent = sr.title;
+      const body = document.getElementById('video-modal-body');
+      const media = parseVideoUrl(sr.url);
+      if (!media) {
+        body.innerHTML = `
+          <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+            <p class="text-sm font-semibold text-txtPrimary">Aucun lien vidéo configuré pour « ${escapeHtml(sr.title)} »</p>
+            <p class="mt-2 max-w-md text-xs leading-relaxed text-txtSecondary">
+              Ouvrez l'espace <strong>Admin</strong> (onglet <em>Showreels</em>) pour coller une URL YouTube, Vimeo ou MP4 direct.
+            </p>
+          </div>`;
+      } else if (media.type === 'mp4') {
+        body.innerHTML = `<video class="h-full w-full object-contain" controls autoplay playsinline src="${escapeHtml(media.src)}"></video>`;
+      } else {
+        body.innerHTML = `<iframe class="h-full w-full" src="${escapeHtml(media.src)}" title="${escapeHtml(sr.title)}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+      }
+      const modal = document.getElementById('video-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeVideoModal() {
+      const modal = document.getElementById('video-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.getElementById('video-modal-body').innerHTML = '';
+      if (document.getElementById('admin-overlay').classList.contains('hidden')) {
+        document.body.style.overflow = '';
+      }
+    }
+
+    function renderPublicExperience() {
+      const list = appData.experience || [];
+      const types = ['Tous', ...Array.from(new Set(list.map(e => e.type).filter(Boolean)))];
+      if (!types.includes(activeExpFilter)) activeExpFilter = 'Tous';
+
+      document.getElementById('experience-filters').innerHTML = types.map(type => {
+        const active = type === activeExpFilter;
+        return `
+          <button
+            type="button"
+            onclick="setExperienceFilter('${escapeHtml(type).replace(/'/g, "\\'")}')"
+            class="border px-3 py-1.5 text-[11px] font-medium uppercase tracking-wider transition ${
+              active
+                ? 'border-txtPrimary bg-txtPrimary text-bgMain'
+                : 'border-borderLine bg-bgCard text-txtSecondary hover:border-txtPrimary hover:text-txtPrimary'
+            }"
+          >
+            ${escapeHtml(type)}
+          </button>
+        `;
+      }).join('');
+
+      const filtered = activeExpFilter === 'Tous' ? list : list.filter(e => e.type === activeExpFilter);
+      const grid = document.getElementById('public-experience-grid');
+      if (!filtered.length) {
+        grid.innerHTML = `<p class="text-sm text-txtSecondary">Aucune expérience pour ce filtre.</p>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(exp => `
+        <article class="flex flex-col justify-between border border-borderLine bg-bgCard p-6 transition hover:border-txtPrimary/70">
+          <div>
+            <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+              <span class="border border-borderLine px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-txtSecondary">${escapeHtml(exp.type)}</span>
+              <span class="text-xs text-txtSecondary">${escapeHtml(exp.period)}</span>
+            </div>
+            <h3 class="font-display text-2xl font-semibold uppercase text-txtPrimary">${escapeHtml(exp.role)}</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-wider text-txtSecondary">${escapeHtml(exp.project)}</p>
+            <p class="mt-4 text-sm leading-relaxed text-txtSecondary">${escapeHtml(exp.details)}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function setExperienceFilter(type) {
+      activeExpFilter = type;
+      renderPublicExperience();
+    }
+
+    function renderPublicSkills() {
+      const grid = document.getElementById('public-skills-grid');
+      grid.innerHTML = (appData.skills || []).slice(0, 3).map(cat => `
+        <div class="border border-borderLine bg-bgCard p-5">
+          <h3 class="font-display text-base font-semibold uppercase tracking-wider text-txtPrimary">${escapeHtml(cat.title)}</h3>
+          <ul class="mt-3 space-y-2 text-xs text-txtSecondary">
+            ${(cat.items || []).map(item => `
+              <li class="flex items-start gap-2">
+                <span class="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-txtPrimary"></span>
+                <span>${escapeHtml(item)}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+
+    function renderPublicEducation() {
+      const list = document.getElementById('public-education-list');
+      list.innerHTML = (appData.education || []).map(edu => `
+        <div class="border border-borderLine bg-bgCard p-5">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <h3 class="font-display text-lg font-semibold uppercase text-txtPrimary">${escapeHtml(edu.degree)}</h3>
+              <p class="mt-1 text-xs text-txtSecondary">${escapeHtml(edu.school)}</p>
+            </div>
+            <span class="border border-borderLine px-2.5 py-1 text-[11px] font-semibold text-txtPrimary">
+              ${escapeHtml(edu.year)}
+            </span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderPublicContact() {
+      const p = appData.profile || DEFAULT_DATA.profile;
+      const cleanTel1 = String(p.phone1 || '').replace(/[^\d+]/g, '');
+      const cleanTel2 = String(p.phone2 || '').replace(/[^\d+]/g, '');
+      document.getElementById('public-contact-grid').innerHTML = `
+        <div class="border border-borderLine bg-bgMain/70 p-4">
+          <p class="text-[10px] font-semibold uppercase tracking-widest text-txtSecondary">Téléphones</p>
+          <a href="tel:${escapeHtml(cleanTel1)}" class="mt-1.5 block text-sm font-medium text-txtPrimary hover:underline">${escapeHtml(p.phone1)}</a>
+          ${p.phone2 ? `<a href="tel:${escapeHtml(cleanTel2)}" class="mt-0.5 block text-sm font-medium text-txtPrimary hover:underline">${escapeHtml(p.phone2)}</a>` : ''}
+        </div>
+        <a href="mailto:${escapeHtml(p.email)}" class="border border-borderLine bg-bgMain/70 p-4 transition hover:border-txtPrimary">
+          <p class="text-[10px] font-semibold uppercase tracking-widest text-txtSecondary">Email</p>
+          <p class="mt-1.5 break-all text-sm font-medium text-txtPrimary">${escapeHtml(p.email)}</p>
+        </a>
+        <div class="border border-borderLine bg-bgMain/70 p-4 sm:col-span-2">
+          <p class="text-[10px] font-semibold uppercase tracking-widest text-txtSecondary">Localisation</p>
+          <p class="mt-1.5 text-sm font-medium text-txtPrimary">${escapeHtml(p.location)}</p>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // AUTHENTIFICATION & ADMIN (7 ONGLETS)
+    // =========================================================================
+    function openAdmin() {
+      document.getElementById('admin-overlay').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      if (isAuthenticated) {
+        showAdminDashboard();
+      } else {
+        document.getElementById('admin-login-screen').classList.remove('hidden');
+        document.getElementById('admin-dashboard').classList.add('hidden');
+        document.getElementById('admin-login-error').classList.add('hidden');
+        document.getElementById('admin-pin-input').value = '';
+      }
+    }
+
+    function closeAdmin() {
+      document.getElementById('admin-overlay').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    async function handleAdminLogin(e) {
+      e.preventDefault();
+      if (!window.crypto || !crypto.subtle) {
+        showToast('Connexion admin : ouvrez le site en https://');
+        return;
+      }
+      await dataReady;
+      const hash = await hashPin(document.getElementById('admin-pin-input').value);
+      // Le code publié dans data.json reste accepté tant que le nouveau n'est pas en ligne
+      if (hash === (publishedData.pinHash || DEFAULT_PIN_HASH)) {
+        isAuthenticated = true;
+        showAdminDashboard();
+      } else {
+        document.getElementById('admin-login-error').classList.remove('hidden');
+      }
+    }
+
+    function logoutAdmin() {
+      isAuthenticated = false;
+      closeAdmin();
+    }
+
+    function showAdminDashboard() {
+      document.getElementById('admin-login-screen').classList.add('hidden');
+      document.getElementById('admin-dashboard').classList.remove('hidden');
+      renderAllAdminPanels();
+      switchAdminTab('profile');
+    }
+
+    function switchAdminTab(tabName) {
+      document.querySelectorAll('.admin-panel').forEach(p => p.classList.add('hidden'));
+      const activePanel = document.getElementById(`tab-${tabName}`);
+      if (activePanel) activePanel.classList.remove('hidden');
+      document.querySelectorAll('.admin-tab').forEach(btn => {
+        const active = btn.dataset.tab === tabName;
+        btn.classList.toggle('border-txtPrimary', active);
+        btn.classList.toggle('text-txtPrimary', active);
+        btn.classList.toggle('border-transparent', !active);
+        btn.classList.toggle('text-txtSecondary', !active);
+      });
+      if (tabName === 'share') initQrCode();
+    }
+
+    function renderAllAdminPanels() {
+      renderAdminProfile();
+      renderAdminExperience();
+      renderAdminHighlights();
+      renderAdminShowreels();
+      renderAdminSkills();
+      renderAdminEducation();
+      renderAdminShare();
+    }
+
+    function renderAdminProfile() {
+      const p = appData.profile || DEFAULT_DATA.profile;
+      document.getElementById('tab-profile').innerHTML = `
+        <div>
+          <h3 class="font-display text-2xl font-semibold uppercase text-txtPrimary">Profil &amp; Contact</h3>
+          <p class="text-xs text-txtSecondary">Modifiez vos informations d'identité, votre profil et vos coordonnées.</p>
+        </div>
+        <div class="max-w-2xl space-y-4 border border-borderLine bg-bgCard p-6">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label class="mb-1.5 block text-xs text-txtSecondary">Nom</label>
+              <input type="text" value="${escapeHtml(p.name)}" onchange="updateProfile('name', this.value)" class="w-full border border-borderLine bg-bgMain px-4 py-2.5 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+            </div>
+            <div>
+              <label class="mb-1.5 block text-xs text-txtSecondary">Titre</label>
+              <input type="text" value="${escapeHtml(p.title)}" onchange="updateProfile('title', this.value)" class="w-full border border-borderLine bg-bgMain px-4 py-2.5 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+            </div>
+          </div>
+          <div>
+            <label class="mb-1.5 block text-xs text-txtSecondary">Profil</label>
+            <textarea rows="4" onchange="updateProfile('summary', this.value)" class="w-full border border-borderLine bg-bgMain px-4 py-2.5 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none">${escapeHtml(p.summary)}</textarea>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label class="mb-1.5 block text-xs text-txtSecondary">Téléphone 1</label>
+              <input type="text" value="${escapeHtml(p.phone1)}" onchange="updateProfile('phone1', this.value)" class="w-full border border-borderLine bg-bgMain px-4 py-2.5 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+            </div>
+            <div>
+              <label class="mb-1.5 block text-xs text-txtSecondary">Téléphone 2</label>
+              <input type="text" value="${escapeHtml(p.phone2)}" onchange="updateProfile('phone2', this.value)" class="w-full border border-borderLine bg-bgMain px-4 py-2.5 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+            </div>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label class="mb-1.5 block text-xs text-txtSecondary">Email</label>
+              <input type="email" value="${escapeHtml(p.email)}" onchange="updateProfile('email', this.value)" class="w-full border border-borderLine bg-bgMain px-4 py-2.5 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+            </div>
+            <div>
+              <label class="mb-1.5 block text-xs text-txtSecondary">Localisation</label>
+              <input type="text" value="${escapeHtml(p.location)}" onchange="updateProfile('location', this.value)" class="w-full border border-borderLine bg-bgMain px-4 py-2.5 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+            </div>
+          </div>
+        </div>`;
+    }
+    function updateProfile(field, value) { appData.profile[field] = value; saveData(); }
+
+    function renderAdminExperience() {
+      document.getElementById('tab-experience').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="font-display text-2xl font-semibold uppercase text-txtPrimary">Expérience artistique</h3>
+            <p class="text-xs text-txtSecondary">Ajoutez, modifiez ou supprimez vos expériences.</p>
+          </div>
+          <button type="button" onclick="addExperience()" class="bg-txtPrimary px-4 py-2 text-xs font-semibold uppercase text-bgMain hover:bg-white">+ Ajouter</button>
+        </div>
+        <div class="space-y-4">
+          ${(appData.experience || []).map((exp, i) => `
+            <div class="space-y-3 border border-borderLine bg-bgCard p-5">
+              <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                <input type="text" value="${escapeHtml(exp.role)}" onchange="updateExperience(${i}, 'role', this.value)" placeholder="Rôle" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+                <input type="text" value="${escapeHtml(exp.project)}" onchange="updateExperience(${i}, 'project', this.value)" placeholder="Production / Projet" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+                <input type="text" value="${escapeHtml(exp.type)}" onchange="updateExperience(${i}, 'type', this.value)" placeholder="Type" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+                <input type="text" value="${escapeHtml(exp.period)}" onchange="updateExperience(${i}, 'period', this.value)" placeholder="Période" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+              </div>
+              <textarea rows="2" onchange="updateExperience(${i}, 'details', this.value)" placeholder="Détails" class="w-full border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none">${escapeHtml(exp.details)}</textarea>
+              <div class="flex justify-end">
+                <button type="button" onclick="removeExperience(${i})" class="border border-red-500/30 px-3 py-1.5 text-xs text-red-400 hover:bg-red-500/10">Supprimer</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>`;
+    }
+    function addExperience() { appData.experience.unshift({ id: 'exp-' + Date.now(), type: 'Série / Production', role: 'Monteur', project: 'Nouvelle production', period: '2026', details: 'Description des missions.' }); saveData(); renderAdminExperience(); }
+    function updateExperience(i, f, v) { appData.experience[i][f] = v; saveData(); }
+    function removeExperience(i) { openConfirmModal('Supprimer cette expérience ?', 'Elle sera retirée du CV public.', () => { appData.experience.splice(i, 1); saveData(); renderAdminExperience(); }); }
+
+    function renderAdminHighlights() {
+      document.getElementById('tab-highlights').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="font-display text-2xl font-semibold uppercase text-txtPrimary">Projets marquants</h3>
+            <p class="text-xs text-txtSecondary">Gérez les œuvres mises en avant.</p>
+          </div>
+          <button type="button" onclick="addHighlight()" class="bg-txtPrimary px-4 py-2 text-xs font-semibold uppercase text-bgMain hover:bg-white">+ Ajouter</button>
+        </div>
+        <div class="space-y-4">
+          ${(appData.highlights || []).map((hl, i) => `
+            <div class="space-y-3 border border-borderLine bg-bgCard p-5">
+              <div class="grid gap-3 sm:grid-cols-3">
+                <input type="text" value="${escapeHtml(hl.format)}" onchange="updateHighlight(${i}, 'format', this.value)" placeholder="Format" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+                <input type="text" value="${escapeHtml(hl.title)}" onchange="updateHighlight(${i}, 'title', this.value)" placeholder="Titre" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+                <input type="text" value="${escapeHtml(hl.selection)}" onchange="updateHighlight(${i}, 'selection', this.value)" placeholder="Sélection" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+              </div>
+              <div class="flex justify-end">
+                <button type="button" onclick="removeHighlight(${i})" class="border border-red-500/30 px-3 py-1.5 text-xs text-red-400 hover:bg-red-500/10">Supprimer</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>`;
+    }
+    function addHighlight() { appData.highlights.push({ id: 'hl-' + Date.now(), format: 'Court-métrage', title: 'NOUVEAU PROJET', selection: 'Sélection officielle' }); saveData(); renderAdminHighlights(); }
+    function updateHighlight(i, f, v) { appData.highlights[i][f] = v; saveData(); }
+    function removeHighlight(i) { openConfirmModal('Supprimer ce projet ?', 'Il sera retiré des Projets marquants.', () => { appData.highlights.splice(i, 1); saveData(); renderAdminHighlights(); }); }
+
+    function renderAdminShowreels() {
+      document.getElementById('tab-showreels').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="font-display text-2xl font-semibold uppercase text-txtPrimary">Showreels</h3>
+            <p class="text-xs text-txtSecondary">Ajoutez vos URLs YouTube, Vimeo ou MP4 directs.</p>
+          </div>
+          <button type="button" onclick="addShowreel()" class="bg-txtPrimary px-4 py-2 text-xs font-semibold uppercase text-bgMain hover:bg-white">+ Ajouter</button>
+        </div>
+        <div class="space-y-4">
+          ${(appData.showreels || []).map((sr, i) => `
+            <div class="space-y-3 border border-borderLine bg-bgCard p-5">
+              <div class="grid gap-3 sm:grid-cols-3">
+                <input type="text" value="${escapeHtml(sr.title)}" onchange="updateShowreel(${i}, 'title', this.value)" placeholder="Titre" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+                <input type="text" value="${escapeHtml(sr.category)}" onchange="updateShowreel(${i}, 'category', this.value)" placeholder="Catégorie" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+                <input type="text" value="${escapeHtml(sr.role)}" onchange="updateShowreel(${i}, 'role', this.value)" placeholder="Rôle" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+              </div>
+              <input type="url" value="${escapeHtml(sr.url)}" onchange="updateShowreel(${i}, 'url', this.value)" placeholder="URL YouTube, Vimeo ou MP4" class="w-full border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+              <div class="flex justify-end">
+                <button type="button" onclick="removeShowreel(${i})" class="border border-red-500/30 px-3 py-1.5 text-xs text-red-400 hover:bg-red-500/10">Supprimer</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>`;
+    }
+    function addShowreel() { appData.showreels.push({ id: 'sr-' + Date.now(), title: 'Nouvel extrait', category: 'Showreel', role: 'Montage, VFX, Étalonnage', url: '' }); saveData(); renderAdminShowreels(); }
+    function updateShowreel(i, f, v) { appData.showreels[i][f] = v; saveData(); }
+    function removeShowreel(i) { openConfirmModal('Supprimer ce showreel ?', 'Cette vidéo sera retirée de la galerie.', () => { appData.showreels.splice(i, 1); saveData(); renderAdminShowreels(); }); }
+
+    function renderAdminSkills() {
+      document.getElementById('tab-skills').innerHTML = `
+        <div>
+          <h3 class="font-display text-2xl font-semibold uppercase text-txtPrimary">Compétences techniques</h3>
+          <p class="text-xs text-txtSecondary">Modifiez, ajoutez ou retirez des éléments dans les 3 catégories.</p>
+        </div>
+        <div class="grid gap-5 md:grid-cols-3">
+          ${(appData.skills || []).slice(0, 3).map((cat, ci) => `
+            <div class="space-y-3 border border-borderLine bg-bgCard p-5">
+              <input type="text" value="${escapeHtml(cat.title)}" onchange="updateSkillTitle(${ci}, this.value)" class="w-full border border-borderLine bg-bgMain px-3 py-2 text-sm font-semibold text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+              <div class="space-y-2">
+                ${(cat.items || []).map((item, ii) => `
+                  <div class="flex items-center gap-2">
+                    <input type="text" value="${escapeHtml(item)}" onchange="updateSkillItem(${ci}, ${ii}, this.value)" class="w-full border border-borderLine bg-bgMain px-3 py-1.5 text-xs text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+                    <button type="button" onclick="removeSkillItem(${ci}, ${ii})" class="border border-red-500/30 px-2 py-1 text-xs text-red-400 hover:bg-red-500/10">×</button>
+                  </div>
+                `).join('')}
+              </div>
+              <button type="button" onclick="addSkillItem(${ci})" class="w-full border border-borderLine bg-bgMain py-1.5 text-xs font-semibold text-txtPrimary hover:border-txtPrimary">+ Ajouter</button>
+            </div>
+          `).join('')}
+        </div>`;
+    }
+    function updateSkillTitle(ci, v) { appData.skills[ci].title = v; saveData(); }
+    function updateSkillItem(ci, ii, v) { appData.skills[ci].items[ii] = v; saveData(); }
+    function addSkillItem(ci) { appData.skills[ci].items.push('Nouvelle compétence'); saveData(); renderAdminSkills(); }
+    function removeSkillItem(ci, ii) { appData.skills[ci].items.splice(ii, 1); saveData(); renderAdminSkills(); }
+
+    function renderAdminEducation() {
+      document.getElementById('tab-education').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="font-display text-2xl font-semibold uppercase text-txtPrimary">Formation</h3>
+            <p class="text-xs text-txtSecondary">Gérez vos diplômes et formations.</p>
+          </div>
+          <button type="button" onclick="addEducation()" class="bg-txtPrimary px-4 py-2 text-xs font-semibold uppercase text-bgMain hover:bg-white">+ Ajouter</button>
+        </div>
+        <div class="space-y-4">
+          ${(appData.education || []).map((edu, i) => `
+            <div class="space-y-3 border border-borderLine bg-bgCard p-5">
+              <div class="grid gap-3 sm:grid-cols-3">
+                <input type="text" value="${escapeHtml(edu.degree)}" onchange="updateEducation(${i}, 'degree', this.value)" placeholder="Diplôme" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none sm:col-span-2" />
+                <input type="text" value="${escapeHtml(edu.year)}" onchange="updateEducation(${i}, 'year', this.value)" placeholder="Année" class="border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+              </div>
+              <input type="text" value="${escapeHtml(edu.school)}" onchange="updateEducation(${i}, 'school', this.value)" placeholder="Établissement" class="w-full border border-borderLine bg-bgMain px-3 py-2 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+              <div class="flex justify-end">
+                <button type="button" onclick="removeEducation(${i})" class="border border-red-500/30 px-3 py-1.5 text-xs text-red-400 hover:bg-red-500/10">Supprimer</button>
+              </div>
+            </div>
+          `).join('')}
+        </div>`;
+    }
+    function addEducation() { appData.education.unshift({ id: 'edu-' + Date.now(), degree: 'Nouvelle formation', school: 'Établissement', year: '2026' }); saveData(); renderAdminEducation(); }
+    function updateEducation(i, f, v) { appData.education[i][f] = v; saveData(); }
+    function removeEducation(i) { openConfirmModal('Supprimer cette formation ?', 'Elle sera retirée de la section Formation.', () => { appData.education.splice(i, 1); saveData(); renderAdminEducation(); }); }
+
+    function getPublicUrl() {
+      const url = new URL(window.location.href);
+      url.searchParams.delete('admin');
+      return url.toString();
+    }
+
+    function renderAdminShare() {
+      const publicUrl = getPublicUrl();
+      document.getElementById('tab-share').innerHTML = `
+        <div class="grid gap-6 lg:grid-cols-2">
+          <div class="space-y-5 border border-borderLine bg-bgCard p-6">
+            <div>
+              <h3 class="font-display text-2xl font-semibold uppercase text-txtPrimary">Partager le CV</h3>
+              <p class="mt-1 text-xs text-txtSecondary">Copiez l'URL publique propre ou téléchargez le QR Code PNG.</p>
+            </div>
+            <div class="flex flex-col gap-2 sm:flex-row">
+              <input id="share-url-input" type="text" readonly value="${escapeHtml(publicUrl)}" class="w-full border border-borderLine bg-bgMain px-3.5 py-2.5 text-xs text-txtPrimary focus:outline-none" />
+              <button type="button" onclick="copyShareUrl()" class="shrink-0 bg-txtPrimary px-4 py-2.5 text-xs font-semibold uppercase text-bgMain hover:bg-white">Copier le lien</button>
+            </div>
+            <div class="flex flex-col items-center gap-4 border border-borderLine bg-bgMain p-6">
+              <div id="qrcode-box" class="bg-white p-3"></div>
+              <button type="button" onclick="downloadQrCode()" class="border border-borderLine bg-bgCard px-4 py-2 text-xs font-semibold text-txtPrimary hover:border-txtPrimary">Télécharger le QR Code (PNG)</button>
+            </div>
+          </div>
+
+          <div class="space-y-6">
+            <div class="space-y-4 border border-borderLine bg-bgCard p-6">
+              <div>
+                <h3 class="font-display text-2xl font-semibold uppercase text-txtPrimary">Code PIN Admin</h3>
+                <p class="mt-1 text-xs text-txtSecondary">Modifiez le mot de passe d'accès à l'administration.</p>
+              </div>
+              <form onsubmit="changeAdminPin(event)" class="space-y-4">
+                <input id="new-pin-input" type="password" minlength="4" placeholder="Nouveau code PIN (min. 4 caractères)" required class="w-full border border-borderLine bg-bgMain px-3.5 py-2.5 text-sm text-txtPrimary focus:border-txtPrimary focus:outline-none" />
+                <button type="submit" class="bg-txtPrimary px-5 py-2.5 text-xs font-semibold uppercase text-bgMain hover:bg-white">Mettre à jour</button>
+              </form>
+            </div>
+
+            <div class="space-y-3 border border-red-500/25 bg-bgCard p-6">
+              <h4 class="text-sm font-semibold text-red-400">Annuler les modifications non publiées</h4>
+              <p class="text-xs text-txtSecondary">Revient à la version actuellement en ligne (data.json).</p>
+              <button type="button" onclick="confirmResetToPdf()" class="border border-red-500/40 bg-red-500/10 px-4 py-2 text-xs font-semibold text-red-400 hover:bg-red-500 hover:text-white">Réinitialiser</button>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function initQrCode() {
+      const box = document.getElementById('qrcode-box');
+      if (!box || typeof QRCode === 'undefined') return;
+      box.innerHTML = '';
+      new QRCode(box, {
+        text: getPublicUrl(),
+        width: 240,
+        height: 240,
+        colorDark: '#131416',
+        colorLight: '#ffffff',
+        correctLevel: QRCode.CorrectLevel.H
+      });
+    }
+
+    function copyShareUrl() {
+      const input = document.getElementById('share-url-input');
+      if (!input) return;
+      input.select();
+      input.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+        showToast('Lien public copié');
+      } catch {
+        showToast('Sélectionnez le lien manuellement');
+      }
+    }
+
+    function downloadQrCode() {
+      const box = document.getElementById('qrcode-box');
+      if (!box) return;
+      const canvas = box.querySelector('canvas');
+      const img = box.querySelector('img');
+      const link = document.createElement('a');
+      link.download = 'QRCode-CV-OUSMANE-CISSE.png';
+      if (canvas) { link.href = canvas.toDataURL('image/png'); link.click(); }
+      else if (img && img.src) { link.href = img.src; link.click(); }
+    }
+
+    async function changeAdminPin(e) {
+      e.preventDefault();
+      const input = document.getElementById('new-pin-input');
+      const val = input.value.trim();
+      if (val.length < 4) return;
+      appData.pinHash = await hashPin(val);
+      input.value = '';
+      saveData(false);
+      showToast('Nouveau code : exportez data.json pour l\'activer');
+    }
+
+    function confirmResetToPdf() {
+      openConfirmModal(
+        'Annuler les modifications ?',
+        'Vos modifications non publiées seront remplacées par la version en ligne.',
+        () => {
+          appData = copyData(publishedData);
+          localStorage.removeItem(DRAFT_KEY);
+          localStorage.removeItem(STORAGE_KEY);
+          renderPublicSite();
+          updateDraftBadge();
+          renderAllAdminPanels();
+          showToast('Version en ligne restaurée');
+        }
+      );
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !document.getElementById('video-modal').classList.contains('hidden')) closeVideoModal();
+    });
+
+    document.addEventListener('DOMContentLoaded', async () => {
+      dataReady = loadServerData();
+      await dataReady;
+      renderPublicSite();
+      if (new URLSearchParams(window.location.search).get('admin') === 'true') openAdmin();
+    });
+  </script>
+</body>
+</html>
