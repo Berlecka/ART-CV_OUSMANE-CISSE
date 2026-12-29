@@ -102,8 +102,9 @@
 
         <button
           type="button"
+          id="admin-button"
           onclick="openAdmin()"
-          class="inline-flex items-center gap-1.5 rounded-full border border-borderLine bg-bgCard px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-txtPrimary transition hover:bg-txtPrimary hover:text-bgMain"
+          class="hidden inline-flex items-center gap-1.5 rounded-full border border-borderLine bg-bgCard px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-txtPrimary transition hover:bg-txtPrimary hover:text-bgMain"
           title="Espace Admin"
         >
           <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
@@ -764,7 +765,7 @@
               <svg class="ml-0.5 h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
             </div>
             <span class="absolute bottom-2.5 right-2.5 bg-black/80 px-2 py-0.5 text-[10px] uppercase tracking-wider text-txtSecondary">
-              ${sr.url ? 'Lire' : 'À lier'}
+              ${sr.url ? 'Lire' : 'Bientôt'}
             </span>
           </div>
           <div class="mt-4 flex items-end justify-between gap-3">
@@ -791,10 +792,7 @@
       if (!media) {
         body.innerHTML = `
           <div class="flex h-full w-full flex-col items-center justify-center p-6 text-center">
-            <p class="text-sm font-semibold text-txtPrimary">Aucun lien vidéo configuré pour « ${escapeHtml(sr.title)} »</p>
-            <p class="mt-2 max-w-md text-xs leading-relaxed text-txtSecondary">
-              Ouvrez l'espace <strong>Admin</strong> (onglet <em>Showreels</em>) pour coller une URL YouTube, Vimeo ou MP4 direct.
-            </p>
+            <p class="text-sm font-semibold text-txtPrimary">La vidéo « ${escapeHtml(sr.title)} » sera bientôt disponible</p>
           </div>`;
       } else if (media.type === 'mp4') {
         body.innerHTML = `<video class="h-full w-full object-contain" controls autoplay playsinline src="${escapeHtml(media.src)}"></video>`;
@@ -1299,6 +1297,10 @@
     });
 
     document.addEventListener('DOMContentLoaded', async () => {
+      // Le bouton Admin n'apparaît qu'avec le lien privé (?admin=true)
+      if (new URLSearchParams(window.location.search).get('admin') === 'true') {
+        document.getElementById('admin-button').classList.remove('hidden');
+      }
       dataReady = loadServerData();
       await dataReady;
       renderPublicSite();
