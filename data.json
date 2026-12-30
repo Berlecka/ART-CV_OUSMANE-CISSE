@@ -6,20 +6,23 @@
     "phone1": "+225 07 99 40 36 48",
     "phone2": "01 04 04 88 97",
     "email": "berlecka.cisse@gmail.com",
-    "location": "Abidjan - Côte d'Ivoire"
+    "location": "Abidjan - Côte d'Ivoire",
+    "heroImage": "banniere.jpg"
   },
   "highlights": [
     {
       "id": "hl-1",
       "format": "Court-métrage",
       "title": "LE FETICHE",
-      "selection": "Sélectionné au Festival de Cannes 2025"
+      "selection": "Sélectionné au Festival de Cannes 2025",
+      "poster": "LE-FETICHE.jpg"
     },
     {
       "id": "hl-2",
       "format": "Long-métrage",
       "title": "INNOCENT MALGRE TOUT",
-      "selection": "Sélectionné au FESPACO 2017"
+      "selection": "Sélectionné au FESPACO 2017",
+      "poster": "IMT.jpg"
     }
   ],
   "experience": [
